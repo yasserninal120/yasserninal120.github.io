@@ -1,18 +1,16 @@
 {
   "app": "debtbook",
-  "version": "1.0.6",
-  "build": 9,
+  "version": "1.0.7",
+  "build": 10,
   "date": "2026-12-08",
   "min_android": "6.0",
-  "apk": "https://yasserninal120.github.io/debtbook/download/Fawater-wa-Duyoon-1.0.6.apk",
+  "apk": "https://yasserninal120.github.io/debtbook/download/Fawater-wa-Duyoon-1.0.7.apk",
   "sha256": "99:FD:12:D1:19:F1:57:44:D3:0E:68:CD:15:C0:19:59:0B:37:75:34:C1:2A:57:74:16:53:BF:37:DF:15:0E:D9",
   "notes": [
-    "تصليح الكيبورد بإضافة دفعة على التابلت",
-    "زر العين لإخفاء الأرصدة",
-    "ملاحظة مع الدفعة",
+    "إخفاء الرصيد صار بس للكرت الرئيسي",
     "تحسينات عامة"
   ],
-  "file_sha256": "7db25dd5553580a1626477ac04eeb8667a66f3c28c8dc4275d141c3d5e24d6c0",
-  "size": 45161368,
-  "min_build": 9
+  "file_sha256": "ab0e91ff0317139b16548fcd82354489e2096717d1d94b480b15a502fe286e0d",
+  "size": 45144984,
+  "min_build": 10
 }
