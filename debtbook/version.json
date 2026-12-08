@@ -1,16 +1,18 @@
 {
   "app": "debtbook",
-  "version": "1.0.5",
-  "build": 8,
-  "date": "2026-10-23",
+  "version": "1.0.6",
+  "build": 9,
+  "date": "2026-12-08",
   "min_android": "6.0",
-  "apk": "https://yasserninal120.github.io/debtbook/download/Fawater-wa-Duyoon-1.0.5.apk",
+  "apk": "https://yasserninal120.github.io/debtbook/download/Fawater-wa-Duyoon-1.0.6.apk",
   "sha256": "99:FD:12:D1:19:F1:57:44:D3:0E:68:CD:15:C0:19:59:0B:37:75:34:C1:2A:57:74:16:53:BF:37:DF:15:0E:D9",
   "notes": [
-    "اشتراك شهري جديد",
-    "تحديث شروط الاستخدام: المبالغ المدفوعة غير قابلة للاسترداد",
-    "إمكانية التحديث الإجباري للإصدارات المهمة"
+    "تصليح الكيبورد بإضافة دفعة على التابلت",
+    "زر العين لإخفاء الأرصدة",
+    "ملاحظة مع الدفعة",
+    "تحسينات عامة"
   ],
-  "file_sha256": "5ef2eadadd3f958ca5eb756856dd09cb6364fe201863d0ba7c7dde3ed9cb8d66",
-  "size": 45013636
+  "file_sha256": "7db25dd5553580a1626477ac04eeb8667a66f3c28c8dc4275d141c3d5e24d6c0",
+  "size": 45161368,
+  "min_build": 9
 }
