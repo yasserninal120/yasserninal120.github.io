@@ -14,6 +14,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<style>
+.has-play{position:relative}
+.card-main::after{content:"";position:absolute;inset:0;border-radius:28px}
+.play-link{position:relative;z-index:1;display:inline-block;margin-top:6px;color:var(--primary);font-weight:600}
+</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -40,11 +45,12 @@
       <div><h3>فواتير وديون</h3><p>ديون الزبائن والموزعين بكل العملات، مع الفواتير وكشوفات الحساب PDF.</p></div>
       <span class="go">التفاصيل ←</span>
     </a>
-    <a class="app-card" href="quran/index.html">
+    <div class="app-card has-play">
       <img src="quran/img/quran-icon.png" alt="أيقونة قارئ القرآن" width="72" height="72">
-      <div><h3>قارئ القرآن</h3><p>المصحف والتلاوة والتفسير وتعلّم التجويد، مجاني وبدون نت.</p></div>
+      <div><h3><a class="card-main" href="quran/index.html">قارئ القرآن</a></h3><p>المصحف والتلاوة والتفسير وتعلّم التجويد، مجاني وبدون نت.</p>
+        <a class="play-link" href="https://play.google.com/store/apps/details?id=com.ninalsoft.quran&amp;referrer=utm_source%3Dninalsoft_site%26utm_medium%3Dwebsite" target="_blank" rel="noopener">Google Play ←</a></div>
       <span class="go">التفاصيل ←</span>
-    </a>
+    </div>
     <div class="app-card soon" aria-disabled="true">
       <span class="brand-mark" style="width:72px;height:72px;border-radius:20px;font-size:28px">+</span>
       <div><h3>تطبيقات جاية قريباً</h3><p>كل تطبيق جديد بينزل على هالموقع أول بأول.</p></div>

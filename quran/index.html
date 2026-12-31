@@ -21,6 +21,10 @@
 .free-band{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--primary-deep);color:#fff;border-radius:22px;padding:18px 20px;font-size:clamp(18px,2.4vw,22px);font-weight:700;margin-bottom:16px}
 .free-band svg{color:var(--gold-light);flex:none}
 .free-note{margin:18px 0 0;text-align:center;color:var(--muted);font-size:16px}
+/* The official file has 13px of clear space around it at this size: the margins put its visible edge in line with the 54px buttons. */
+.play-badge{flex:none;margin:-13px -12px}
+.play-badge img{width:207px;height:80px}
+.play-note{display:block;max-width:460px;margin-top:14px;text-decoration:none}
 </style>
 </head>
 <body>
@@ -40,7 +44,9 @@
         تنزيل التطبيق
       </a>
       <a class="btn btn-ghost" href="install/index.html">طريقة التثبيت</a>
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.ninalsoft.quran&amp;referrer=utm_source%3Dninalsoft_site%26utm_medium%3Dwebsite" target="_blank" rel="noopener"><img src="img/google-play-badge-ar.png" alt="احصل عليه من Google Play" width="207" height="80"></a>
     </div>
+    <span class="dl-safe play-note">على Google Play باسم «القرآن الكريم وتفسيره». إذا المتجر مو متاح ببلدك، نزّل الـ APK من الزر.</span>
     <p class="dl-note">التنزيل بيكمّل لحاله، فيك تسكّر الصفحة. بتلاقي الملف بالإشعارات أو بمجلد التنزيلات. الحجم: <span id="dlmb">45.6</span> م.ب</p>
     <a class="dl-safe" id="dlsafe" href="install/index.html#problems">طلعتلك رسالة "الحزمة غير صالحة"؟ نزّل بالطريقة الآمنة</a>
     <div class="dl-box" id="dlbox" hidden aria-live="polite"></div>
@@ -95,6 +101,7 @@
     <div style="flex:1;min-width:240px"><h3 style="margin:0">قبل ما تثبّت</h3><p>التطبيق من موقعنا مباشرة، مو من المتجر. أول مرة بيطلب منك أندرويد تسمح بالتثبيت من المتصفح.</p>
       <span class="mono fp" id="fp">بصمة التوقيع SHA-256: 08:A3:86:B9:B2:5F:98:17:E7:CC:D7:24:BD:E2:68:26:BC:E9:3A:21:BC:6F:71:22:10:83:5E:7B:ED:90:A2:06</span></div>
     <a class="btn btn-primary" href="install/index.html">طريقة التثبيت</a>
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.ninalsoft.quran&amp;referrer=utm_source%3Dninalsoft_site%26utm_medium%3Dwebsite" target="_blank" rel="noopener"><img src="img/google-play-badge-ar.png" alt="احصل عليه من Google Play" width="207" height="80"></a>
   </div>
 </div></section>
 
