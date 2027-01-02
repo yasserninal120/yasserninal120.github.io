@@ -1,17 +1,14 @@
 {
   "app": "gymbook",
-  "version": "2.0.1",
-  "build": 4,
+  "version": "2.0.2",
+  "build": 5,
   "date": "2027-01-02",
   "min_android": "7.0",
-  "apk": "https://yasserninal120.github.io/gymbook/download/Daftar-Al-Nadi-2.0.1.apk",
+  "apk": "https://yasserninal120.github.io/gymbook/download/Daftar-Al-Nadi-2.0.2.apk",
   "sha256": "99:FD:12:D1:19:F1:57:44:D3:0E:68:CD:15:C0:19:59:0B:37:75:34:C1:2A:57:74:16:53:BF:37:DF:15:0E:D9",
   "notes": [
-    "رقم المشترك وصورته أكبر بالقائمة، والبحث بالرقم",
-    "عليهم دفع صارت مقسومة: مداومين، وحسابهم مجمّد",
-    "كلمة سر الحسابات بتنطلب مع كل حذف وكل تعديل، وبتسمح بعملية وحدة بس",
-    "إذا حذفت التطبيق بتنحذف بياناته. خود نسخة احتياطية قبل"
+    "اللي دافع سلف ما عاد يطلع مجمّد"
   ],
-  "file_sha256": "215f2822bf1f275f6174eb1e9c75b62526fd4157aa8597f05978e187078c3274",
+  "file_sha256": "fc60501009ab345a17c2bfe75645fd506ad10b84a66e4b972ca0ab2ab2e740f1",
   "size": 44883335
 }
