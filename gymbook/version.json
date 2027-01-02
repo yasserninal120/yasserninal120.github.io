@@ -1,14 +1,16 @@
 {
   "app": "gymbook",
-  "version": "2.0.2",
-  "build": 5,
+  "version": "2.0.3",
+  "build": 6,
   "date": "2027-01-02",
   "min_android": "7.0",
-  "apk": "https://yasserninal120.github.io/gymbook/download/Daftar-Al-Nadi-2.0.2.apk",
+  "apk": "https://yasserninal120.github.io/gymbook/download/Daftar-Al-Nadi-2.0.3.apk",
   "sha256": "99:FD:12:D1:19:F1:57:44:D3:0E:68:CD:15:C0:19:59:0B:37:75:34:C1:2A:57:74:16:53:BF:37:DF:15:0E:D9",
   "notes": [
+    "قائمة المشتركين بشكلين: صور أو لائحة",
+    "التحديث الجاي بينزل وبيتثبّت من جوّا التطبيق",
     "اللي دافع سلف ما عاد يطلع مجمّد"
   ],
-  "file_sha256": "fc60501009ab345a17c2bfe75645fd506ad10b84a66e4b972ca0ab2ab2e740f1",
-  "size": 44883335
+  "file_sha256": "54c3ea92d2e38eb511c71d81cdcc8ff92d3278236d347560c72942ae30498114",
+  "size": 45096755
 }
